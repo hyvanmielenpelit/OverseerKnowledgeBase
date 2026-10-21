@@ -66,7 +66,7 @@ The wiki's Settings page groups the categories thematically (a "General Settings
 | 12 | Forum Posting | Discord progress posting, diagnostics |
 | 13 | Server Posting | GnollHack Account, scores, bones sharing, save tracking |
 | 14 | Replays | Recording and cloud upload |
-| 15 | Overseer | Spoiler policy, verbosity, game context, client data access, consent |
+| 15 | Overseer | Game context, client data access, consent |
 | 16 | System | Logging, sound banks, rendering internals, dumplogs, caches |
 
 ## 1. General
@@ -242,14 +242,13 @@ Behaviour of the Gnoll Overseer AI assistant.
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| Allow Spoilers | On / Off | Off | On: the Overseer freely discusses game mechanics, item identities, monster stats, and optimal strategies. Off: it avoids revealing information you have not discovered yet. |
-| Verbose Responses | On / Off | Off | On: detailed explanations and longer responses. Off: concise, action-oriented answers. |
 | Send Game Context | On / Off | On | On: opening the Overseer from the game menu automatically sends the current game snapshot and message history. Off: no such data is sent. |
-| Client Data Access | On / Off | On | Lets the Overseer request extra data from your game client, such as the full message history. That data is sent to the AI provider. Turning this off also forces Game Actions off. |
-| Game Actions | On / Off | Off | Would let the Overseer suggest and perform in-game actions, each requiring your confirmation. **Unavailable in this version** — the switch is greyed out. |
+| Client Data Access | On / Off | On | Lets the Overseer request extra data from your game client, such as the full message history. That data is sent to the AI provider. |
 | Data Consent | Status + Revoke button | None | Not a toggle. Shows whether you have accepted the AI data-processing disclosure ("Accepted" or "None"). The **Revoke** button is enabled only once consent has been accepted; revoking makes the disclosure appear again the next time you open the Overseer. |
 
-**Spoiler policy.** Allow Spoilers governs only the third tier of a three-tier policy. Core mechanics (damage formulas, AC, encumbrance, skill training, status effects, controls) are always explained. Specific item identities, monster abilities, and artifact powers are revealed only once the Overseer verifies you have already encountered them. Future dungeon branches, unencountered bosses, quest objectives, endgame content, and optimal meta-strategies are withheld unless Allow Spoilers is on.
+**Spoilers and response length.** Spoiler-free mode and response length are Overseer account settings, not game settings: **Spoiler-Free Mode** (on by default) and **Verbose Responses** (off by default), under Settings → General on the Overseer website. They apply to every chat, including chats opened from the game. Older versions of the game show **Allow Spoilers** and **Verbose Responses** switches in this category, which no longer have any effect, and a grayed-out **Game Actions** switch, which is not available yet.
+
+**Spoiler policy.** Spoiler-Free Mode governs only the third tier of a three-tier policy. Core mechanics (damage formulas, AC, encumbrance, skill training, status effects, controls) are always explained. Specific item identities, monster abilities, and artifact powers are revealed only once the Overseer verifies you have already encountered them. Future dungeon branches, unencountered bosses, quest objectives, endgame content, and optimal meta-strategies are withheld while Spoiler-Free Mode is on.
 
 **Not in these settings.** Choosing an AI model, providing your own API key (BYOK), and managing conversation history are done in the **web interface** at overseer.gnollhack.com, not in the in-game Settings screen.
 

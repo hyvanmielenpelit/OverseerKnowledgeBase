@@ -127,7 +127,8 @@ Reach the Settings page from the link at the bottom of the sidebar. Changes save
 
 | Setting | Values | Default | What it does |
 |---|---|---|---|
-| **Spoiler-Free Mode** | On / Off | **On** | Limits hints so the Overseer does not spoil things you have not discovered. This is the web equivalent of the game's **Allow Spoilers** setting, inverted. |
+| **Spoiler-Free Mode** | On / Off | **On** | Limits hints so the Overseer does not spoil things you have not discovered. Applies to every chat, including chats opened from the game. |
+| **Verbose Responses** | On / Off | Off | Longer, detailed answers with background and edge cases. Off: short answers that lead with the recommendation. |
 | **Show Source Code References** | On / Off | Off | Lets the AI cite source file names and line numbers in its replies. Overridden by the game's Developer Mode. |
 | **Show parallel-execution badge in the model selector** | On / Off | On | Shows the *Sequential* / *On request* badges in the model dropdowns. Only appears when the server has the feature enabled. |
 | **Show Thinking and Tool Use** | Minimal / Blocks / Text / Blocks and text | **Minimal** | How much of the AI's background work you see. *Blocks* shows collapsible tool-call blocks, *Text* shows its running commentary, *Blocks and text* shows both. |
@@ -266,7 +267,7 @@ Pointing title generation at a small, cheap model is a good way to keep costs do
 | A conversation vanished | It was inactive for 90 days, or it went to Trash and the 30-day grace period expired. Pin conversations you want to keep. |
 | "Overseer requires an internet connection" | The Overseer is online-only; there is no offline mode. |
 
-> **See also:** get_knowledge_article("settings_reference") for the **Overseer** category in the game's own Settings screen — Allow Spoilers, Send Game Context, Client Data Access, and Data Consent.
+> **See also:** get_knowledge_article("settings_reference") for the **Overseer** category in the game's own Settings screen — Send Game Context, Client Data Access, and Data Consent.
 > **See also:** get_knowledge_article("gnollhack_account_website") for the GnollHack Account site whose login the Overseer shares.
 > **See also:** get_knowledge_article("app_navigation") for reaching the Overseer from the In-Game and About menus.
 > **Wiki:** For screenshots and any feature added after this article was written, search the wiki for **Introduction to Gnoll Overseer** and **Advanced Guide to Gnoll Overseer** under Guides.

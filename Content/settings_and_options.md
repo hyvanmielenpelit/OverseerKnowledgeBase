@@ -53,7 +53,7 @@ Settings are organised into these categories. Full per-setting tables with defau
 | 12 | **Forum Posting** | Post Game Progress, Discord Webhook Link, Post Diagnostic Data |
 | 13 | **Server Posting** | Account URL, User Name, Password, Post Top Scores, Share Bones Files, whitelist/blacklist, Save File Tracking |
 | 14 | **Replays** | Record Game, Show Recording, Auto-Upload to Cloud, Cloud Storage |
-| 15 | **Overseer** | Allow Spoilers, Verbose Responses, Send Game Context, Client Data Access, Game Actions *(unavailable in this version)*, Data Consent |
+| 15 | **Overseer** | Send Game Context, Client Data Access, Data Consent |
 | 16 | **System** | Developer Mode, logging switches, dumplog format, sound-bank loading, Skia/GPU rendering switches, Default Vi-Keys, On Switching Apps, GPU cache sizes |
 
 Platform-conditional settings:
