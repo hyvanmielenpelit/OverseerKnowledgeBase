@@ -5,6 +5,7 @@ summary: Touch controls, keyboard shortcuts, command buttons, and input customiz
 
 #### 1. Touch Controls (Mobile)
 - Tap an adjacent tile to move/attack
+- In Travel Mode, tapping a wall, solid rock or a tree next to you searches for hidden things instead of moving. While you are wielding a pick-axe, dwarvish mattock or spade of colossal excavation with Auto-Dig on, tapping a wall or solid rock starts digging instead, and tapping a tree neither searches nor digs: you are only told that you need an axe or a saw. Traditional Get Position does not change any of this: it applies only when the game asks you to pick a location. Setting the `travel` option off stops the search, and also stops tap-to-travel
 - Tap a distant tile in Travel Mode to auto-travel
 - Long-press for context menu / far look
 
