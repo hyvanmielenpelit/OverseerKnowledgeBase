@@ -21,9 +21,11 @@ summary: Touch controls, keyboard shortcuts, command buttons, and input customiz
 
 #### 3. Command Button Rows
 - Top row: Inventory, Search, Wait, Drop, Chat, Kick, Repeat
-- Bottom row: Swap Weapon, Fire, Throw, Cast Spell, Zap Wand, Apply Item, More Commands
+- Bottom row: Swap Weapon, Fire, Throw, Cast Spell, Zap Wand, Apply Item, More
+- These two rows are the full layout, the default on Windows. When the window is wide enough, the two rows are joined into one, with the top row's buttons on the left and the bottom row's on the right. With Settings → Layout → Simple Command Layout on, the default on Android and iOS, there are only seven command buttons, in one row: Inventory, Search, Swap, Kick, Cast, Repeat, More
 - Corner buttons: Stats (abilities), Equipment (worn items)
-- "More Commands" opens a searchable catalog of all game commands
+- The last command button is labeled **More** in both layouts. It opens the More Commands catalog. On desktop the catalog has a search field and by default shows all commands on one page. On mobile it has no search field, and by default you swipe between pages titled Common Commands and Additional Commands, and in the full layout also a third page titled Context and More Commands
+- In the paged catalog, Name is on the Additional Commands page: first in the bottom row when the screen is upright, last in the top row when it is in landscape. Extended, which opens the `#` extended commands, is on the last page
 
 #### 4. Keyboard Shortcuts (Desktop)
 - Brief overview of common keys (a–z for commands, arrow keys for movement)
